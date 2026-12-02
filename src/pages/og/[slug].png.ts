@@ -18,7 +18,7 @@ interface Card { title: string; url: string; meta?: string }
 export const getStaticPaths: GetStaticPaths = async () => {
   const posts = await getPosts();
   const pages: Record<string, Card> = {
-    home: { title: "Getting AI into production, and keeping it alive there.", url: "mcorte.com" },
+    home: { title: "Getting AI into production, and building the teams that keep it there.", url: "mcorte.com" },
     posts: { title: "Notes from production", url: "mcorte.com/posts" },
     about: { title: "About Miguel Côrte", url: "mcorte.com/about" },
     focus: { title: "Into production, and alive there.", url: "mcorte.com/focus" },
