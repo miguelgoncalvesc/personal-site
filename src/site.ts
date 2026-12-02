@@ -7,7 +7,7 @@ export const SITE = {
     "Getting AI and automation into production, and keeping them alive there. Notes on AI agents, automation and engineering leadership by Miguel Côrte.",
   email: "hello@mcorte.com",
   // Short line next to the name on the home page.
-  pill: "Helping teams ship AI to production",
+  pill: "Engineering leader shipping AI to production",
   social: {
     linkedin: "https://www.linkedin.com/in/miguelgoncalvesc",
     x: "https://x.com/mgoncalvesc",
