@@ -93,6 +93,11 @@ const isCurrent = (href: string) => path.startsWith(href);
         if (read() === "accepted") load();
       })();
     </script>
+    <script is:inline>
+      // Vercel Web Analytics: cookieless page views, no consent needed.
+      window.va = window.va || function () { (window.vaq = window.vaq || []).push(arguments); };
+    </script>
+    <script is:inline defer src="/_vercel/insights/script.js"></script>
     <slot name="head" />
   </head>
   <body id="top">
