@@ -14,7 +14,9 @@ In the first half of 2026, [about 560,000 new apps](https://startupsdecoded.subs
 
 Downloads grew 2%.
 
-Those two numbers explain the AI business better than most keynotes. The cost of making a product collapsed. The number of people waiting for one didn't move.
+Those two numbers explain the AI business better than most keynotes. The cost of making a product collapsed. The number of people waiting for one barely moved.
+
+![More apps, same demand. New App Store apps grew 84% in the first quarter of 2026 compared with a year earlier; downloads grew 2% in the first half. Source: Sensor Tower.](apps-vs-downloads.png)
 
 If you plan to grow with AI in 2027, by launching a product, a service or a new offer to your customers, the build is no longer the plan. It's the entry ticket.
 
@@ -55,6 +57,8 @@ Read that again if you're about to spend January improving your demo. The demo w
 Suppose you get in. Will they stay?
 
 [A study of software companies](https://chartmogul.com/reports/saas-retention-the-ai-churn-wave/) found that the typical AI-native business kept just 40% of its recurring revenue after a year. But the average hides the useful part. Products under $50 a month kept 23%. Products at $250 a month or more kept 70%, about the same as ordinary business software. (The study covers about 200 AI-native companies, so read the split as a direction, not a rule.)
+
+![Share of recurring revenue kept after a year by AI products: 23% under $50 a month, 45% from $50 to $249, 70% at $250 or more. Source: ChartMogul, 2025.](retention-by-price.png)
 
 Price alone doesn't make people stay. My reading is that a higher price forces a different relationship: someone had to approve it, connect it and defend it. A cheap tool gets tried. An important one gets installed in how people work.
 
